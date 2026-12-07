@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.zip
+*.blend
+*.blend[0-9]*
+*.log
+*.sqlite*
+.env
+.env.*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

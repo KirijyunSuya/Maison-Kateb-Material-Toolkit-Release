@@ -1,0 +1,22 @@
+{
+  "label": "Modern Warfare 2019 · 参考规则",
+  "state": "参考代码追踪；无已确认实物验收",
+  "reference": "MDS 2.0.0 Buttonmw19 + COD MAIN SHADER",
+  "enabled": true,
+  "base": "0x0",
+  "normal": "0x9",
+  "opacity": "0x1b",
+  "mask": "0x7b",
+  "detail": [],
+  "emission": null,
+  "emission_mask": null,
+  "known_unmapped": {},
+  "normal_layout": "AG_Z1_DX",
+  "roughness": "one_minus_r",
+  "metal_bias": 0.5,
+  "ao_gain": 0,
+  "sharpen_mix": 0.5,
+  "emission_gain": 0,
+  "mask_space": "sRGB",
+  "detail_enable": "0x44"
+}

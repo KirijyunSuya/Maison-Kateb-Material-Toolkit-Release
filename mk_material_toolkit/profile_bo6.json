@@ -1,0 +1,27 @@
+{
+  "label": "Black Ops 6 · 人物与装备",
+  "state": "BO6 样本验证；参考图默认分支",
+  "reference": "MDS 2.0.0 BO6 multiplayer loader + COD MAIN SHADER",
+  "enabled": true,
+  "base": "0x52",
+  "normal": "0x53",
+  "opacity": "0x55",
+  "mask": "0x59",
+  "detail": [
+    "0x4a",
+    "0x4b",
+    "0x4c"
+  ],
+  "emission": "0x54",
+  "emission_mask": "0x78",
+  "known_unmapped": {
+    "0x5": "低对比度数据；参考 BO6 加载器未接入，游戏用途未知"
+  },
+  "normal_layout": "AG_Z1_DX",
+  "roughness": "one_minus_r",
+  "metal_bias": 0.5,
+  "ao_gain": 0,
+  "sharpen_mix": 0.5,
+  "emission_gain": 0,
+  "mask_space": "sRGB"
+}

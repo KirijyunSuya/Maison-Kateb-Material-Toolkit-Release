@@ -1,0 +1,34 @@
+{
+  "label": "Modern Warfare III · 基础实测",
+  "state": "König 基础已实测；高级支持覆盖色与细节层",
+  "reference": "MDS 2.0.0 Buttonmwiii + COD MAIN SHADER; not assigned to MWII",
+  "enabled": true,
+  "base": "0x0",
+  "normal": "0x4",
+  "opacity": "0xc",
+  "mask": "0x26",
+  "detail": [
+    "0x5",
+    "0x6",
+    "0x7"
+  ],
+  "emission": "0x9",
+  "emission_mask": "0x33",
+  "known_unmapped": {
+    "0x32": "参考覆盖色选择遮罩；Standard 保持原基础色",
+    "0x1d": "真实 DXT1 低对比灰度数据；用途仍未确认"
+  },
+  "normal_layout": "AG_Z1_DX",
+  "roughness": "one_minus_r",
+  "metal_bias": 0.5,
+  "ao_gain": 0,
+  "sharpen_mix": 0.5,
+  "emission_gain": 0,
+  "mask_space": "sRGB",
+  "emission_mask_space": "Non-Color",
+  "advanced": {
+    "category": "layered",
+    "overlay": "0x32",
+    "detail_controls": true
+  }
+}

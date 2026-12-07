@@ -1,0 +1,50 @@
+{
+  "name": "BO6 人物装备（实验）",
+  "evidence": "Westpoint Medic PNG/TXT; MDS Shader 2.0.0 wiring reference; engine decode unverified",
+  "rules": {
+    "0x52": {
+      "label": "基础颜色 RGB；Alpha 用途未验证",
+      "state": "sample_rgb",
+      "role": "Base Color",
+      "channel": "RGB",
+      "colorspace": "sRGB",
+      "alpha": "not_mapped"
+    },
+    "0x53": {
+      "label": "参考实现的主法线输入；RGB/Alpha 编码未验证",
+      "state": "inspect"
+    },
+    "0x59": {
+      "label": "细节分区遮罩；各通道用途未验证",
+      "state": "inspect"
+    },
+    "0x5": {
+      "label": "低对比度数据；用途未知",
+      "state": "inspect"
+    },
+    "0x54": {
+      "label": "参考实现的灯光颜色；用途未验证",
+      "state": "inspect"
+    },
+    "0x55": {
+      "label": "参考实现的颜色遮罩；用途未验证",
+      "state": "inspect"
+    },
+    "0x4a": {
+      "label": "参考实现的细节法线 1；编码未验证",
+      "state": "inspect"
+    },
+    "0x4b": {
+      "label": "参考实现的细节法线 2；编码未验证",
+      "state": "inspect"
+    },
+    "0x4c": {
+      "label": "参考实现的细节法线 3；编码未验证",
+      "state": "inspect"
+    },
+    "0x78": {
+      "label": "参考实现的灯光遮罩；用途未验证",
+      "state": "inspect"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "label": "Black Ops 7 · 人物与装备",
+  "state": "Wei Lin FBX 样本；参考图默认材质分支",
+  "reference": "MDS 2.0.0 Buttonbo7 + COD MAIN SHADER",
+  "enabled": true,
+  "base": "0x46",
+  "normal": "0x47",
+  "opacity": "0x49",
+  "mask": "0x4d",
+  "detail": [
+    "0x4a",
+    "0x4b",
+    "0x4c"
+  ],
+  "emission": "0x57",
+  "emission_mask": "0x60",
+  "known_unmapped": {
+    "0x5": "低对比度数据；参考 BO7 人物加载器未使用"
+  },
+  "normal_layout": "AG_Z1_DX",
+  "roughness": "one_minus_r",
+  "metal_bias": 0.5,
+  "ao_gain": 0,
+  "sharpen_mix": 0.5,
+  "emission_gain": 0,
+  "mask_space": "Non-Color"
+}
